@@ -1,5 +1,3 @@
-# Robot Informativo Sobre Primeros Auxilios y Medidor de Parámetros Vitales  
-
 ## Índice
 
 0. [Home](Home)
