@@ -1,4 +1,7 @@
 # Diseño e implementación del software
+
+## Diagrama de flujo
+![Diagrama](https://github.com/mpph21/Proyecto-Byul/blob/main/diagrama%20.png)
 ## Código sobre las diferentes pruebas unitarias de sensores y actuadores 
 ### max30102_prueba.py
 
