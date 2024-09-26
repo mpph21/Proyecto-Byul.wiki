@@ -2,7 +2,7 @@
 
 ## Integrantes
 
-* Yuri Tatiana Ferro Perdomo
+* Yuri Tatiana Muñoz Perdomo
 
 * Maria Paula Párraga Hernández
 
