@@ -4,6 +4,9 @@
 
 ![Diagrama caja negra](https://github.com/mpph21/Proyecto-Byul/blob/main/diagrama_de_caja_negra.jpg)
 
+## Diagrama de flujo general del proyecto
+![Diagrama general](https://github.com/mpph21/Proyecto-Byul/blob/main/diagrama%20.png)
+
 ## Impacto ambiental y  acciones de mitigación 
 
 * Reducción de desechos médicos.
