@@ -30,8 +30,11 @@ El proyecto propone una solución innovadora: un robot que brindará informació
 
 ## Poster
 
-![Poster proyecto](https://github.com/mpph21/Proyecto-Byul/blob/main/Byul.Encuentro.Ingenia.Futuro.2024-1S.pdf)
+![Poster proyecto ](https://github.com/mpph21/Proyecto-Byul/blob/main/poster.jpg)
                
+## Resultado final
+
+![Prototipo final](https://github.com/mpph21/Proyecto-Byul/blob/main/robot.jpg)
 
 
 
